@@ -1,7 +1,7 @@
-VERSION=7.2.22
+VERSION=7.2.24
 REL=1
 RAWHIDE=46
-REPOS="f45 f44 f43"
+REPOS="f45 f44"
 
 if [ -z "$1" ]
 then
